@@ -1,0 +1,158 @@
+{
+ "source": "Our World in Data CO2 and GHG emissions (github.com/owid/co2-data), release 2026-11-10",
+ "years": [
+  1990,
+  2024
+ ],
+ "gdp_last_year": 2022,
+ "forecast_years": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029,
+  2030
+ ],
+ "validation": {
+  "entities": 168,
+  "origins": [
+   2006,
+   2009,
+   2012,
+   2015,
+   2018
+  ],
+  "selection_origins": [
+   2006,
+   2009,
+   2012
+  ],
+  "held_out_origin": 2018,
+  "methods": {
+   "naive": {
+    "median_held_apeh": [
+     4.3,
+     9.7,
+     8.8,
+     10.4,
+     14.3,
+     16.1
+    ],
+    "median_held": 10.7
+   },
+   "linear10": {
+    "median_held_apeh": [
+     5.1,
+     10.4,
+     8.2,
+     9.3,
+     11.3,
+     12.7
+    ],
+    "median_held": 9.4
+   },
+   "holt": {
+    "median_held_apeh": [
+     4.8,
+     10.0,
+     8.0,
+     10.9,
+     13.4,
+     13.3
+    ],
+    "median_held": 10.7
+   },
+   "ensemble": {
+    "median_held_apeh": [
+     4.5,
+     9.6,
+     7.0,
+     9.2,
+     12.8,
+     12.1
+    ],
+    "median_held": 9.2
+   }
+  },
+  "bands": {
+   "naive": [
+    10.7,
+    16.4,
+    20.4,
+    24.7,
+    28.1,
+    30.7
+   ],
+   "linear10": [
+    13.7,
+    18.4,
+    20.3,
+    24.6,
+    28.4,
+    32.1
+   ],
+   "holt": [
+    10.5,
+    16.0,
+    18.7,
+    21.5,
+    27.1,
+    28.7
+   ],
+   "ensemble": [
+    10.5,
+    15.4,
+    17.6,
+    21.0,
+    25.7,
+    27.4
+   ]
+  },
+  "coverage": {
+   "naive": [
+    0.82,
+    0.76,
+    0.85,
+    0.86,
+    0.88,
+    0.86
+   ],
+   "linear10": [
+    0.82,
+    0.71,
+    0.83,
+    0.87,
+    0.88,
+    0.89
+   ],
+   "holt": [
+    0.83,
+    0.68,
+    0.8,
+    0.79,
+    0.82,
+    0.82
+   ],
+   "ensemble": [
+    0.82,
+    0.7,
+    0.83,
+    0.85,
+    0.86,
+    0.86
+   ]
+  },
+  "selected_median_held": 10.6,
+  "selected_counts": {
+   "naive": 58,
+   "linear10": 36,
+   "holt": 45,
+   "ensemble": 29
+  }
+ },
+ "notes": [
+  "GDP ends in 2022",
+  "Consumption-based emissions not included",
+  "Aggregates (continents) excluded; World kept"
+ ]
+}
