@@ -2,7 +2,7 @@
 
 An interactive dashboard that asks four questions of the same data: what happened (descriptive), why (diagnostic), what could happen next (predictive) and what would it take to change course (prescriptive). It does not stop at the headline number: every change is broken down into the forces that cause it.
 
-**Live demo:** _(added after publishing)_ · **Data:** Our World in Data CO2 and greenhouse gas emissions (release of 10 Nov 2026), limited to 1990-2024.
+**Live demo:** [https://arsyadika.github.io/co2-emissions-world-indonesia/](https://arsyadika.github.io/co2-emissions-world-indonesia/) · **Data:** Our World in Data CO2 and greenhouse gas emissions (release of 10 Nov 2026), limited to 1990-2024.
 
 ## What you can do
 - **Plain-language guide:** every tab starts with a short "How to read this page" box and says which data it uses.
@@ -59,7 +59,7 @@ Serve `site/` with any static server, for example `python -m http.server`. A Git
 
 Dasbor interaktif yang mengajukan empat pertanyaan pada data yang sama: apa yang terjadi (deskriptif), mengapa (diagnostik), apa yang mungkin terjadi (prediktif), dan apa yang perlu dilakukan agar arahnya berubah (preskriptif). Dasbor ini tidak berhenti pada angka akhir: setiap perubahan diuraikan menjadi kekuatan penyebabnya.
 
-**Demo:** _(ditambahkan setelah dipublikasikan)_ · **Data:** Our World in Data, emisi CO2 dan gas rumah kaca (rilis 10 Nov 2026), dibatasi 1990-2024.
+**Demo:** [https://arsyadika.github.io/co2-emissions-world-indonesia/](https://arsyadika.github.io/co2-emissions-world-indonesia/) · **Data:** Our World in Data, emisi CO2 dan gas rumah kaca (rilis 10 Nov 2026), dibatasi 1990-2024.
 
 ## Yang bisa dilakukan
 - **Panduan bahasa awam:** setiap tab dibuka dengan kotak singkat "How to read this page" dan menyebut data yang dipakai.
