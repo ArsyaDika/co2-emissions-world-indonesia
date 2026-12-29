@@ -443,7 +443,7 @@ function indonesia(root) {
       h('table', {}, [h('thead', {}, h('tr', {}, ['#', 'Country', 'CO2 2024 (Mt)', 'Per person (t)', 'Change since 2010'].map((t) => h('th', {}, t)))),
         h('tbody', {}, peerRows.map((r, j) => h('tr', { class: r.n === 'Indonesia' ? 'sel' : '' }, [h('td', {}, j + 1), h('td', {}, r.n), h('td', {}, fmt(r.co2)), h('td', {}, fmt(r.pc, 2)), h('td', {}, pct(r.ch, 0))])))]),
       note('Ranked by CO2 per person. Group totals are the sum of member countries.')),
-    card('Target check on a comparable basis', (() => { const g = SEC.Indonesia?.['Total excluding LULUCF']?.ghg; return g ? h('p', {}, `Climate Watch, all greenhouse gases excluding land use: ${fmt(g[20])} Mt in 2010, ${fmt(g[33])} Mt in 2023 (${pct((g[33] / g[20] - 1) * 100, 0)}). Climate Action Tracker (CAT) estimates 2030 levels of 1,737 Mt (unconditional) and 1,643 Mt (conditional) excluding land use for the 2022 pledge. These are CAT's own conversions of the pledge percentages, not figures printed in the NDC, and we could not open the official document to check them. Both are above the 2023 level, so the pledge as converted by CAT would still allow growth.`) : h('p', {}, 'No data.'); })(), note(COPY.notes.ndc)),
+    card('Target check on a comparable basis', (() => { const g = SEC.Indonesia?.['Total excluding LULUCF']?.ghg; return g ? h('p', {}, `Climate Watch, all greenhouse gases excluding land use: ${fmt(g[20])} Mt in 2010, ${fmt(g[33])} Mt in 2023 (${pct((g[33] / g[20] - 1) * 100, 0)}). The official 2022 Enhanced NDC (Annex 1) sets a 2030 business-as-usual level of 2,869 MtCO2e including forestry and land use, and targets of 1,953 Mt (unconditional) and 1,632 Mt (conditional). Excluding forestry and land use that is about 1,739 and 1,647 Mt. Both are above the 2023 level, so the pledge as written would still allow growth. The NDC counts other sectors than Climate Watch, so use this as a rough guide.`) : h('p', {}, 'No data.'); })(), note(COPY.notes.ndc)),
     card('Outlook and target', h('p', {}, `Forecast 2030 (${COPY.methods.ensemble}): ${fmt(best.forecast[5])} Mt, with a typical held-out miss of ${VAL.methods.ensemble.median_held}% across countries.`), note(COPY.notes.ndc),
       h('button', { class: 'btn', type: 'button', onclick: () => { state.tab = 'scenarios'; state.sEnt = 'Indonesia'; render(); } }, 'Open Indonesia in Scenarios')));
 }
@@ -472,14 +472,14 @@ function about(root) {
       'Continental and income-group aggregates are excluded to avoid double counting; "World" is kept for comparison.',
       'The legacy OWID GitHub repository is archived; newer files with a different energy definition are published on the OWID site.',
       'Forecasts continue recent patterns; they are not predictions. The held-out test includes the 2020 shock, so the miss is larger than in a calm period.',
-      'The target on the Scenarios tab is a number you choose, not an official goal. The pledge percentages (31.89% and 43.20% below business as usual) are quoted by CAT from the NDC; the absolute levels are CAT\'s own conversion and use different accounting from this dataset.',
+      'The target on the Scenarios tab is a number you choose, not an official goal. The pledge (31.89% and 43.20% below business as usual) comes from the official 2022 Enhanced NDC and uses different accounting from this dataset.',
       'Sector figures come from Climate Watch (to 2023) and use another inventory than OWID; the two disagree by up to about 20% in some years, so they are never mixed in one calculation.',
       'Tested in Chromium; not yet tested in Safari or Firefox.',
     ].map((t) => h('li', {}, t)))),
     card('Sources and licences', h('ul', {}, [
       'Our World in Data CO2 and greenhouse gas emissions dataset (github.com/owid/co2-data), 1990-2024.',
       'Climate Watch. 2026. GHG Emissions. Washington, DC: World Resources Institute, CC BY 4.0 (www.climatewatchdata.org/ghg-emissions). Agriculture series: FAO 2025, FAOSTAT Emissions Database. Fuel combustion series: GHG Emissions from Fuel Combustion, OECD/IEA, 2025. Climate Watch and its partners do not endorse this dashboard. The land-use series is not redistributed because FAO allows republication only on request.',
-      'Climate Action Tracker (climateactiontracker.org, Indonesia targets page) for the pledge percentages and its own absolute 2030 levels excluding land use. The official Enhanced NDC (UNFCCC, 2022) could not be opened from this build environment, so cite the NDC document directly for anything beyond the percentages.',
+      'Indonesia Enhanced Nationally Determined Contribution (UNFCCC, 23 September 2022), Annex 1, for the pledge and its sector table. Climate Action Tracker was used only to cross-check the figures.',
     ].map((t) => h('li', {}, t)))),
     card('Author', h('p', {}, [`Built by ${AUTHOR.name}. `, h('a', { href: AUTHOR.github, rel: 'noopener' }, 'Source code'), ' · ', h('a', { href: AUTHOR.linkedin, rel: 'noopener' }, 'LinkedIn')])));
 }

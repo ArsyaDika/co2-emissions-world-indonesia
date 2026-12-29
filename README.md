@@ -33,7 +33,7 @@ An interactive dashboard that asks four questions of the same data: what happene
 - Validation uses five rolling forecast origins. Methods are chosen on 2006-2012 only and scored on a held-out origin (2018, forecasting 2019-2024, which includes the 2020 shock). Bands are the 80th percentile of past errors at each horizon.
 - GDP ends in 2022, so driver and decoupling analysis stop there. Continental aggregates are excluded. Decoupling counts depend on the definition (24 to 75 of 121 countries for 2012-2022).
 - Land-use CO2 is volatile, so rankings that include it can change a lot between years.
-- The 2030 target on the Scenarios tab is a number you choose, not an official goal. National pledge percentages come from Climate Action Tracker (absolute levels are its own conversion) and use different accounting (for example Indonesia's NDC implies about 742 Mt for 2010 versus about 607 Mt in OWID), so they are not compared directly. The two inventories (OWID and Climate Watch) differ by a median of about 14-16% for countries with data in both; the cause is not verified, so each figure carries its source.
+- The 2030 target on the Scenarios tab is a number you choose, not an official goal. The national pledge (Indonesia's 2022 Enhanced NDC) uses different accounting: its 2010 level excluding forestry and land use is 687 Mt, versus about 607 Mt in OWID and 739 Mt in Climate Watch, so it is not compared directly. The two inventories (OWID and Climate Watch) differ by a median of about 14-16% for countries with data in both; the cause is not verified, so each figure carries its source.
 - The Drivers tab is accounting, not proof of cause: more people does not emit CO2 by itself. Use the Sectors tab for the activities that emit.
 - Sector data (Climate Watch, 1990-2023) and OWID (to 2024) are different inventories; they are never mixed in one calculation and growth rates are quoted with their source. Land-use series are not redistributed (FAO allows republication only on request).
 - Tested in Chromium only. The interface is available in English and Indonesian (EN/ID switch); numbers keep a decimal point in both.
@@ -41,7 +41,7 @@ An interactive dashboard that asks four questions of the same data: what happene
 ## Sources and licences
 - Our World in Data, CO2 and greenhouse gas emissions dataset (github.com/owid/co2-data).
 - Climate Watch. 2026. GHG Emissions. Washington, DC: World Resources Institute, CC BY 4.0. Agriculture: FAO 2025, FAOSTAT Emissions Database. Fuel combustion: GHG Emissions from Fuel Combustion, OECD/IEA, 2025. Climate Watch and its partners do not endorse this project.
-- Climate Action Tracker (Indonesia targets page) for the pledge percentages (31.89% unconditional, 43.20% conditional) and its own absolute 2030 levels excluding land use. The official Enhanced NDC could not be opened from the build environment (the UNFCCC site blocks automated requests), so cite the NDC document directly for anything beyond the percentages.
+- Indonesia Enhanced Nationally Determined Contribution (UNFCCC, 23 September 2022), Annex 1, for the pledge and its sector table (read from the official document). Climate Action Tracker was used only to cross-check the figures.
 
 ## Run it locally
 ```
@@ -90,7 +90,7 @@ Dasbor interaktif yang mengajukan empat pertanyaan pada data yang sama: apa yang
 - Validasi memakai lima titik awal prakiraan bergulir. Metode dipilih hanya dari 2006-2012 dan dinilai pada titik awal yang disisihkan (2018, memprakirakan 2019-2024, termasuk guncangan 2020). Pita adalah persentil ke-80 galat masa lalu pada tiap horizon.
 - PDB berakhir pada 2022, sehingga analisis pendorong dan decoupling berhenti di sana. Agregat benua dikeluarkan. Jumlah negara decoupling bergantung pada definisi (24 sampai 75 dari 121 negara untuk 2012-2022).
 - CO2 alih guna lahan sangat berayun, sehingga peringkat yang memasukkannya bisa berubah banyak antar tahun.
-- Target 2030 di tab Skenario adalah angka yang Anda pilih, bukan tujuan resmi. Persentase janji nasional berasal dari Climate Action Tracker (level absolut adalah konversinya sendiri) dan memakai perhitungan berbeda (NDC Indonesia menyiratkan sekitar 742 Mt untuk 2010, dibanding sekitar 607 Mt di OWID), sehingga tidak dibandingkan langsung. Dua inventaris (OWID dan Climate Watch) berbeda median sekitar 14-16% untuk negara yang ada di keduanya; penyebabnya belum diverifikasi, jadi setiap angka mencantumkan sumbernya.
+- Target 2030 di tab Skenario adalah angka yang Anda pilih, bukan tujuan resmi. Janji nasional (NDC Tambahan Indonesia 2022) memakai perhitungan berbeda: level 2010 tanpa kehutanan dan lahan adalah 687 Mt, dibanding sekitar 607 Mt di OWID dan 739 Mt di Climate Watch, sehingga tidak dibandingkan langsung. Dua inventaris (OWID dan Climate Watch) berbeda median sekitar 14-16% untuk negara yang ada di keduanya; penyebabnya belum diverifikasi, jadi setiap angka mencantumkan sumbernya.
 - Tab Drivers adalah hitungan pembukuan, bukan bukti sebab-akibat: lebih banyak orang tidak menghasilkan CO2 dengan sendirinya. Pakai tab Sectors untuk aktivitas yang mengemisi.
 - Data sektor (Climate Watch, 1990-2023) dan OWID (sampai 2024) adalah inventaris berbeda; keduanya tidak dicampur dalam satu perhitungan dan angka pertumbuhan disebut bersama sumbernya. Seri alih guna lahan tidak disebarkan ulang (FAO hanya mengizinkan lewat permintaan).
 - Baru diuji di Chromium. Antarmuka tersedia dalam bahasa Inggris dan Indonesia (tombol EN/ID); angka tetap memakai titik desimal di kedua bahasa.
@@ -98,7 +98,7 @@ Dasbor interaktif yang mengajukan empat pertanyaan pada data yang sama: apa yang
 ## Sumber dan lisensi
 - Our World in Data, dataset emisi CO2 dan gas rumah kaca (github.com/owid/co2-data).
 - Climate Watch. 2026. GHG Emissions. Washington, DC: World Resources Institute, CC BY 4.0. Pertanian: FAO 2025, FAOSTAT Emissions Database. Pembakaran bahan bakar: GHG Emissions from Fuel Combustion, OECD/IEA, 2025. Climate Watch dan mitranya tidak mendukung proyek ini.
-- Climate Action Tracker (halaman target Indonesia) untuk persentase janji (31,89% tanpa syarat, 43,20% bersyarat) dan level absolut 2030 tanpa lahan versi CAT sendiri. NDC Tambahan resmi tidak dapat dibuka dari lingkungan build (situs UNFCCC memblokir permintaan otomatis), jadi kutip dokumen NDC langsung untuk hal di luar persentase.
+- Indonesia Enhanced Nationally Determined Contribution (UNFCCC, 23 September 2022), Lampiran 1, untuk janji dan tabel sektornya (dibaca dari dokumen resmi). Climate Action Tracker hanya dipakai untuk pemeriksaan silang angka.
 
 ## Menjalankan secara lokal
 ```

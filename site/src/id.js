@@ -588,5 +588,17 @@ export const ID = {
 "{e} targets page) for the pledge percentages and its own absolute {n} levels excluding land use": "{e} halaman target) untuk persentase janji dan level absolut {n}-nya sendiri tanpa lahan",
 "{e}'s {n} Enhanced NDC targets a {n} (unconditional) and up to {n} (conditional) cut against a {n} business-as-usual path, as quoted by Climate Action Tracker": "NDC Tambahan {e} tahun {n} menargetkan pengurangan {n} (tanpa syarat) dan hingga {n} (bersyarat) terhadap jalur bisnis seperti biasa {n}, seperti dikutip Climate Action Tracker",
 "{n}": "{n}",
-"{n}) could not be opened from this build environment": "{n}) tidak dapat dibuka dari lingkungan build ini"
+"{n}) could not be opened from this build environment": "{n}) tidak dapat dibuka dari lingkungan build ini",
+"Both are above the {n} level, so the pledge as written would still allow growth": "Keduanya di atas level {n}, sehingga janji seperti yang tertulis masih memungkinkan pertumbuhan",
+"Climate Action Tracker was used only to cross-check the figures": "Climate Action Tracker hanya dipakai untuk pemeriksaan silang angka",
+"Data used on this page: OWID, plus Climate Watch for the target check; pledge from the official {n} Enhanced NDC": "Data yang dipakai di halaman ini: OWID, ditambah Climate Watch untuk pemeriksaan target; janji dari NDC Tambahan {n} yang resmi",
+"Excluding forestry and land use that is about {n} and {n} Mt": "Tanpa kehutanan dan lahan, itu sekitar {n} dan {n} Mt",
+"For {n} the same table gives {n} MtCO2e excluding forestry and land use": "Untuk {n}, tabel yang sama memberi {n} MtCO2e tanpa kehutanan dan lahan",
+"That sits between the OWID all-gas series ({n} Mt) and Climate Watch ({n} Mt), so compare targets only with the Climate Watch series on the Sectors tab": "Angka itu berada di antara seri semua gas OWID ({n} Mt) dan Climate Watch ({n} Mt), jadi bandingkan target hanya dengan seri Climate Watch di tab Sektor",
+"The NDC counts other sectors than Climate Watch, so use this as a rough guide": "NDC menghitung sektor yang berbeda dari Climate Watch, jadi gunakan ini sebagai panduan kasar",
+"The official {n} Enhanced NDC (Annex {n}) sets a {n} business-as-usual level of {n} MtCO2e including forestry and land use": "NDC Tambahan {n} yang resmi (Lampiran {n}) menetapkan level bisnis seperti biasa {n} sebesar {n} MtCO2e termasuk kehutanan dan lahan",
+"The pledge ({n} and {n} below business as usual) comes from the official {n} Enhanced NDC and uses different accounting from this dataset": "Janji ({n} dan {n} di bawah bisnis seperti biasa) berasal dari NDC Tambahan {n} yang resmi dan memakai perhitungan berbeda dari dataset ini",
+"and targets of {n} Mt (unconditional) and {n} Mt (conditional)": "dan target {n} Mt (tanpa syarat) dan {n} Mt (bersyarat)",
+"{e} Enhanced Nationally Determined Contribution (UNFCCC, {n} September {n}), Annex {n}, for the pledge and its sector table": "{e} Enhanced Nationally Determined Contribution (UNFCCC, {n} September {n}), Lampiran {n}, untuk janji dan tabel sektornya",
+"{e}'s {n} Enhanced NDC cuts emissions by {n} (unconditional) and up to {n} (conditional) against a {n} business-as-usual path of {n} MtCO2e including forestry and land use": "NDC Tambahan {n} milik {e} memangkas emisi {n} (tanpa syarat) dan hingga {n} (bersyarat) terhadap jalur bisnis seperti biasa {n} sebesar {n} MtCO2e termasuk kehutanan dan lahan"
 };
